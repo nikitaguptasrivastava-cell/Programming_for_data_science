@@ -1,7 +1,7 @@
 # Programming_for_data_science
 # LinkedIn Job Market Analysis and Job Prediction
 
-A data science project that studies job postings to uncover labor market trends, Top 10 job markets, and build machine learning models that predict job categories or opportunities in the market.
+A data science project that studies job postings to uncover labor market trends, Top 10 job in the market, and build machine learning models that predict job categories or opportunities in the market.
 
 ## Project Goals
 
